@@ -1,0 +1,89 @@
+[Ticket #1042] Subject: Confused about onboarding steps
+Body: I signed up yesterday and the setup wizard just stops after step 3 with no explanation of what to do next. I've read the docs twice and still don't understand how to connect my first data source. This is way more confusing than it needs to be for a "5 minute setup."
+
+[Ticket #1043] Subject: Charged twice this month
+Body: My card was billed on the 1st and again on the 15th for the same Pro plan. I only have one active subscription. Please refund the duplicate charge — this is the second billing error in three months and it's starting to feel like I can't trust your invoicing.
+
+[Ticket #1044] Subject: Feature request - dark mode
+Body: Would love to see a dark mode option in the dashboard. Not urgent but would make late-night monitoring sessions much easier on the eyes. Several of my teammates have asked about this too.
+
+[Ticket #1045] Subject: Slack integration not posting messages
+Body: I connected the Slack integration three days ago following the guide exactly, but no alerts are showing up in the channel. I've tried reconnecting twice. There's no error message anywhere, it just silently does nothing.
+
+[Ticket #1046] Subject: Onboarding checklist doesn't match the actual UI
+Body: The onboarding checklist tells me to click "Invite Team" in the top nav, but that button doesn't exist anywhere in my dashboard. Spent 20 minutes hunting for it before giving up and emailing support.
+
+[Ticket #1047] Subject: Invoice shows wrong plan name
+Body: My invoice for this month lists "Starter" plan but I upgraded to "Business" two months ago and I'm being charged the Business price. Just a cosmetic issue but confusing when reviewing expenses with finance.
+
+[Ticket #1048] Subject: Would like a CSV export option
+Body: Right now the only way to get our usage data out is via the API. A simple "Export to CSV" button on the reports page would save our analyst a lot of scripting time. Feature request, not urgent.
+
+[Ticket #1049] Subject: Salesforce sync silently failing for a week
+Body: We just discovered our Salesforce integration has been failing silently since last Tuesday — no records have synced and we got zero notification. We made business decisions based on stale data because of this. This is a serious reliability problem and we're now questioning whether to continue with this platform.
+
+[Ticket #1050] Subject: Can't figure out how to add teammates
+Body: New user here — I can't find where to invite my team members to the workspace. The docs mention an "Invite" button but I don't see it anywhere on my plan tier. Is this a Pro-only feature? Nothing in the UI tells me that.
+
+[Ticket #1051] Subject: Billed for seats we removed last month
+Body: We downsized from 12 to 8 seats last month and confirmed the change in the admin panel, but this month's invoice still shows 12 seats. Please correct this and refund the difference — we're a small team and this overcharge matters to our budget.
+
+[Ticket #1052] Subject: API webhook fires twice for every event
+Body: Every webhook event we receive is duplicated — we get the exact same payload twice within a second of each other. Our downstream system is now processing everything twice, which is causing data integrity issues on our end. Has been happening for about 5 days.
+
+[Ticket #1053] Subject: Feature request - bulk edit for tags
+Body: Currently I have to edit tags one record at a time, which is painful when reorganizing hundreds of items. A bulk edit / multi-select option would be hugely helpful for our workflow.
+
+[Ticket #1054] Subject: Onboarding email never arrived
+Body: Signed up for the trial but never received the "verify your email" message, checked spam folder too. Had to use the support chat just to get my account activated. This should really not require a support ticket.
+
+[Ticket #1055] Subject: Annual plan billed at monthly rate
+Body: I selected the annual billing option specifically because it's cheaper, but I was charged the monthly rate x12 instead of the discounted annual price. That's a meaningful overcharge and I need this corrected immediately or I'll have to dispute the charge with my bank.
+
+[Ticket #1056] Subject: Zapier integration breaks after any field rename
+Body: Every time we rename a custom field in our workspace, the Zapier integration silently stops mapping that field and we lose data in our downstream automations until we notice and manually remap it. This has happened 4 times now and is eroding our trust in the integration.
+
+[Ticket #1057] Subject: Request: keyboard shortcuts for common actions
+Body: Would be great to have keyboard shortcuts (like "c" to create new item, "/" to search) similar to Linear or Superhuman. Power users on our team would really appreciate this.
+
+[Ticket #1058] Subject: Confusing pricing page during upgrade
+Body: When I tried to upgrade from Starter to Business, the pricing page showed a different monthly total than what actually got charged to my card. The discrepancy was about $15/month higher than advertised. Please clarify or fix the pricing page.
+
+[Ticket #1059] Subject: Free trial ended without warning, lost access mid-task
+Body: My 14-day trial ended right in the middle of preparing a report for my manager and I got instantly locked out with zero warning email beforehand. Lost about an hour of unsaved work. At minimum there should be a "trial ending in 3 days" notice.
+
+[Ticket #1060] Subject: HubSpot integration duplicating contacts
+Body: The HubSpot two-way sync is creating duplicate contact records instead of updating existing ones. We now have over 300 duplicate entries in HubSpot that our sales team has to manually clean up. This bug is actively costing us hours of work every week and we are seriously considering switching tools if it isn't fixed soon.
+
+[Ticket #1061] Subject: Suggestion - allow custom branding on shared reports
+Body: When we share reports with clients, it would be great to add our own logo instead of the default platform branding. Not a blocker, just a nice-to-have for client-facing use cases.
+
+[Ticket #1062] Subject: Downgrade option is impossible to find
+Body: I wanted to downgrade from Business to Starter since we're using fewer features than expected, but there's no downgrade button anywhere — only "Upgrade" options are visible. Had to email support just to ask how, which shouldn't be necessary for something this basic.
+
+[Ticket #1063] Subject: Refund requested - unused annual subscription
+Body: We purchased an annual plan three weeks ago but have decided the tool isn't a fit for our workflow after all. Requesting a pro-rated refund per your stated refund policy. If this isn't handled smoothly we'll have to escalate with our procurement team.
+
+[Ticket #1064] Subject: Onboarding video is outdated
+Body: The "Getting Started" video linked from the onboarding checklist shows a UI that looks nothing like the current dashboard — buttons are in different places and some features shown don't even exist anymore. Very confusing for a first impression.
+
+[Ticket #1065] Subject: API rate limit way too low for our use case
+Body: We're hitting the 100 requests/minute rate limit constantly during our daily sync job, which causes failures we then have to manually retry. Could you either raise the limit for paid plans or provide a bulk endpoint?
+
+[Ticket #1066] Subject: Wrong currency charged on invoice
+Body: My account is set to EUR everywhere in the UI but this month's invoice charged me in USD, which came out about 8% higher after conversion fees from my bank. Please fix the currency on future invoices and refund the difference.
+
+[Ticket #1067] Subject: Feature idea - saved filter views
+Body: It would help a lot if we could save our commonly used filter combinations as named views instead of rebuilding them every time we open a report. Small quality-of-life improvement.
+
+[Ticket #1068] Subject: Integration marketplace listing is broken
+Body: The Notion integration page in your marketplace links to a 404. Not urgent since we can find the docs elsewhere, but might be losing you signups from people who give up at that dead link.
+
+[Ticket #1069] Subject: Considering cancelling - repeated sync failures
+Body: This is the third integration failure we've reported this quarter (Salesforce, then Slack, now the API webhooks). Each time it's "silent" — no alert, we just find out data is missing days later. We are actively evaluating alternative platforms because we can no longer trust that our data is syncing correctly, and that's a dealbreaker for a tool we pay for specifically to keep systems in sync.
+
+[Ticket #1070] Subject: Support response time has gotten much slower
+Body: Used to get a reply within a few hours, now tickets are sitting for 3-4 days without so much as an acknowledgment. Our onboarding-related question sat unanswered for so long we just figured it out ourselves through trial and error.
+
+[Ticket #1071] Subject: Great feature - loving the new dashboard redesign
+Body: Just wanted to say the new dashboard layout you shipped last week is a big improvement — easier to find what I need and loads noticeably faster. Keep up the good work.
